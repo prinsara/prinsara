@@ -2,7 +2,6 @@
 
 <h1>About Me 🐘</h1>
 
-<h3>Still figuring things out</h3>
 
 </div>
 
